@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "ahmedtal3at\\.vercel\\.app" }],
+      "destination": "https://ahmedtalaat.devs.dev/:path*",
+      "permanent": true
+    }
+  ]
+}
